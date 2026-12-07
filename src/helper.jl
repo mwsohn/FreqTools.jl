@@ -151,9 +151,9 @@ function Base.show(io::IO, m::TAB3OUT)
             table_format=TextTableFormat(;
                 @text__no_vertical_lines,
                 horizontal_lines_at_column_labels=[1],
-                horizontal_line_at_data_rows = :all,
+                horizontal_lines_at_data_rows = :all,
                 vertical_line_after_row_label_column=true))
-
+    
         if m.tests == true
             (i, j) = size(m.omat[i])
             testarray = map(x -> x[1], m.omat[i])[1:i-1, 1:j-1]
